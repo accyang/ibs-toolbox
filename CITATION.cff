@@ -1,0 +1,97 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the paper for the
+  kind of sequence you analysed (listed under references and in README.md).
+title: "Information-based similarity (IBS) toolbox for MATLAB and Python"
+abstract: >-
+  Distance between symbolic sequences (binary sequences of time series,
+  written text, genetic sequences) from the rank order and the frequency of
+  their words, and a non-randomness index, with MATLAB and Python
+  implementations that give the same results.
+type: software
+version: "2.0"
+date-released: "2026-12-25"
+license: BSD-3-Clause
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/ibs-toolbox"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - information-based similarity
+  - symbolic sequence
+  - rank order statistics
+  - heart rate variability
+  - stylometry
+  - alignment-free sequence comparison
+references:
+  - type: article
+    title: "Linguistic analysis of the human heartbeat using frequency and rank order statistics"
+    authors:
+      - family-names: Yang
+        given-names: A. C.
+      - family-names: Hseu
+        given-names: S. S.
+      - family-names: Yien
+        given-names: H. W.
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Peng
+        given-names: C. K.
+    journal: "Physical Review Letters"
+    year: 2003
+    volume: 90
+    issue: 10
+    start: 108103
+    doi: 10.1103/PhysRevLett.90.108103
+  - type: article
+    title: "Information categorization approach to literary authorship disputes"
+    authors:
+      - family-names: Yang
+        given-names: A. C.
+      - family-names: Peng
+        given-names: C. K.
+      - family-names: Yien
+        given-names: H. W.
+      - family-names: Goldberger
+        given-names: A. L.
+    journal: "Physica A: Statistical Mechanics and its Applications"
+    year: 2003
+    volume: 329
+    start: 473
+    end: 483
+    doi: "10.1016/S0378-4371(03)00622-8"
+  - type: article
+    title: "Genomic classification using an information-based similarity index: application to the SARS coronavirus"
+    authors:
+      - family-names: Yang
+        given-names: A. C.
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Peng
+        given-names: C. K.
+    journal: "Journal of Computational Biology"
+    year: 2005
+    volume: 12
+    issue: 8
+    start: 1103
+    end: 1116
+    doi: 10.1089/cmb.2005.12.1103
+  - type: article
+    title: "Statistical physics approach to categorize biologic signals: from heart rate dynamics to DNA sequences"
+    authors:
+      - family-names: Peng
+        given-names: C. K.
+      - family-names: Yang
+        given-names: A. C.
+      - family-names: Goldberger
+        given-names: A. L.
+    journal: "Chaos"
+    year: 2007
+    volume: 17
+    issue: 1
+    start: "015115"
+    doi: 10.1063/1.2716147

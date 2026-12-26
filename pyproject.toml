@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ibstoolbox"
+version = "2.0"
+description = "Information-based similarity index between symbolic sequences: time series, written text, genetic sequences"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Albert C. Yang" },
+]
+keywords = ["information-based similarity", "IBS", "symbolic sequence", "rank order statistics", "heart rate variability", "stylometry"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = ["numpy>=1.17"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+
+[project.urls]
+Homepage = "https://precisionpsychiatry.org/tools/"
+Repository = "https://github.com/accyang/ibs-toolbox"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+py-modules = ["ibs"]

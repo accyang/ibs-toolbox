@@ -1,0 +1,10 @@
+# Store text with LF line endings in the repository
+* text=auto
+
+# The example files are kept byte for byte: their line endings and encodings are part of the examples
+example/** -text
+
+*.mat binary
+*.pdf binary
+*.zip binary
+*.whl binary
