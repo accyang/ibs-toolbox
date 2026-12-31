@@ -5,6 +5,7 @@
 | Version | 2.0, 25 December 2026 |
 | From | Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital — <https://precisionpsychiatry.org/> |
 | Source | <https://github.com/accyang/ibs-toolbox> |
+| Web page | <https://precisionpsychiatry.org/tools/information-based-similarity/> |
 | Earlier version | 1.2.0 of 22 May 2014, on [MATLAB Central File Exchange (46691)](https://www.mathworks.com/matlabcentral/fileexchange/46691-information-based-similarity-toolbox) |
 | Licence | BSD 3-Clause ([LICENSE](LICENSE)) |
 | Cite as | See [How to cite](#how-to-cite) |
